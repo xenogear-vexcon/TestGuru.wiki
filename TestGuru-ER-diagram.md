@@ -1,0 +1,1 @@
+![ER-diagram](https://github.com/xenogear-vexcon/TestGuru/blob/master/ER-diagram_TestGuru.jpg)
